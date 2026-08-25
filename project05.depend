@@ -1,0 +1,25 @@
+# depslib dependency file v1.0
+1763184507 source:c:\users\kai\desktop\csci172\project05\main.cpp
+	<string>
+	<GLUT/glut.h>
+	<GL/glut.h>
+	<stdlib.h>
+	<iostream>
+	<SOIL2.h>
+	<stdlib.h>
+	<iostream>
+	<SOIL2.h>
+	<math.h>
+	<vector>
+	<fstream>
+	<sstream>
+	<string>
+
+1756492067 c:\users\kai\desktop\csci172\common\include\gl\glut.h
+	<windows.h>
+	<stdlib.h>
+	<GL/gl.h>
+	<GL/glu.h>
+
+1758910166 c:\users\kai\desktop\csci172\common\include\soil2.h
+
